@@ -6,3 +6,8 @@ job_id,company,role,skills,location,experience
 105,Zoho,Software Developer,"Python, Java, SQL",Coimbatore,Fresher
 106,Cognizant,Data Scientist,"Python, SQL, Machine Learning",Chennai,Experienced
 107,IBM,AI Engineer,"Python, Deep Learning, Gen AI",Bangalore,Fresher
+108,Freshworks,Backend Developer,"Python, FastAPI, SQL, Docker",Chennai,Fresher
+109,HCLTech,Data Engineer,"Python, SQL, Spark, ETL",Hyderabad,Experienced
+110,Capgemini,BI Developer,"SQL, Power BI, Tableau, Excel",Bangalore,Fresher
+111,LTIMindtree,Machine Learning Engineer,"Python, Scikit-Learn, NLP, Git",Chennai,Experienced
+112,Thoughtworks,Junior Full Stack Developer,"Python, JavaScript, SQL, Git",Remote,Fresher
